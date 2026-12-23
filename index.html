@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PuellaMagi — Magiuswings</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;width:min(1160px,91%);background:#100e16;color:#faf3ee;font:17px/1.65 system-ui,sans-serif;--rose:#ffb7cb;--line:#403440}
+header,footer,nav{display:flex;align-items:center;justify-content:space-between;gap:1em;flex-wrap:wrap}
+header,footer{padding:24px 0;color:#cec3ce}header,section{border-bottom:1px solid var(--line)}section{padding:54px 0}
+h1,h2{font:normal clamp(32px,4.3vw,62px)/1.16 Georgia,serif;letter-spacing:-.035em;margin:12px 0 20px}
+h1{font-size:clamp(56px,8vw,112px);margin:0}small,header strong{color:var(--rose);font:600 13px/1.6 monospace;letter-spacing:.12em}
+p{max-width:70ch;color:#d6cbd6}img{width:100%;display:block}figure{margin:24px 0 0}figcaption{color:#ded4dc;margin-top:12px}
+button,a{color:inherit}button{font:inherit;background:none;border:1px solid var(--line);padding:7px 14px;cursor:pointer}button:hover,button:focus-visible{border-color:var(--rose)}
+button[aria-pressed=true]{background:var(--rose);color:#21121c}nav{margin-top:14px;gap:6px}nav button{flex:1}
+html[lang=en] [lang=zh],html[lang=zh] [lang=en]{display:none}
+.grid{display:grid;grid-template-columns:1fr 1.1fr;gap:5%;align-items:center}
+.bar{height:22px;margin:10px 0 22px;background:var(--line)}.bar b{display:block;height:100%;background:var(--rose)}.bar:last-child b{background:#a49adf}
+footer{font-size:14px} @media(max-width:720px){.grid{display:block}nav button{flex:1 0 45%}section{padding:34px 0}body{font-size:15px}header{font-size:13px}}
+</style>
+<header><strong>✧　MAGIUSWINGS</strong><button id="lang" type="button"><span lang="en">简体中文</span><span lang="zh">English</span></button></header>
+<main>
+<section style="padding-top:14px">
+<small>RIMWORLD　 /　 MOD PORTFOLIO</small>
+<h1>PuellaMagi</h1>
+<p lang="en">When a spell fills the screen, can you still read the battlefield?</p>
+<p lang="zh">当一道魔法铺满屏幕，你还能看清战场吗？</p>
+<figure><a id="full" href="images/impact.png"><img id="shot" alt="Combat VFX · 战场实机" src="images/impact.png" width="1601" height="900" style="height:auto"></a>
+<nav aria-label="Frames / 画面">
+<button data-frame="signal" aria-pressed="false">01　<span lang="en">Gathering</span><span lang="zh">聚拢</span></button>
+<button data-frame="impact" aria-pressed="true">02　<span lang="en">Impact</span><span lang="zh">落光</span></button>
+<button data-frame="feathers" aria-pressed="false">03　<span lang="en">Clearing</span><span lang="zh">间隙</span></button>
+<button data-frame="pulse" aria-pressed="false">04　<span lang="en">Next pulse</span><span lang="zh">下一轮</span></button>
+</nav>
+<figcaption lang="en">RimWorld 1.7 · Switch frames and follow the ground ring as the light rises and recedes. Click the image for full size.</figcaption>
+<figcaption lang="zh">环世界 1.7 · 切换四个时刻，观察强光明灭之间地面的圆环。点击画面查看原尺寸。</figcaption></figure>
+</section>
+<section><small>02　 /　 WORLD DESIGN</small>
+<h2 lang="en">Three futures for one colony</h2><h2 lang="zh">一座殖民地，三种未来</h2>
+<p lang="en">Leave the main story off, face Heaven’s Trial with the world protected, or risk losing it all. No route is selected in advance. The colonists below are the people who will live with that decision.</p>
+<p lang="zh">让殖民地过平凡的明日，在世界受到保护时迎接试炼，或是承担灭世的风险。没有预选路线。地平线上站着的，是要承担这次选择后果的人。</p>
+<a href="images/fate.png"><img loading="lazy" src="images/fate.png" alt="Fate of the World · 世界命运"></a>
+</section>
+<section class="grid"><div><small>03　 /　 COMBAT AI　 ·　 1.6</small>
+<h2 lang="en">Two more casts.<br>63.2% less damage.</h2><h2 lang="zh">多施法两次，<br>有效伤害少了 63.2%。</h2>
+<p lang="en">Same starting save, one reload each, 2,400 actionable ticks for the target. A single Silver Rift hit accounted for 104.83 damage in the baseline. All eight missed in the candidate. One pair of runs cannot establish why.</p>
+<p lang="zh">同一起始存档，各重载一次，目标均可行动 2,400 tick。基线中一次银色裂隙命中造成 104.83 有效伤害，候选八次全部落空。仅凭这组对照还不能确定原因。</p></div>
+<div><p lang="en">Total effective damage · Devil Homura</p><p lang="zh">恶魔焰 · 总有效伤害</p>
+<span lang="en">Baseline</span><span lang="zh">基线</span>　169.85<div class="bar"><b></b></div>
+<span lang="en">Candidate</span><span lang="zh">候选</span>　62.50<div class="bar"><b style="width:36.8%"></b></div></div></section>
+</main>
+<footer><span lang="en">Unofficial fan project · In-game captures only</span><span lang="zh">非官方同人项目 · 仅展示游戏实机截图</span><a href="https://github.com/Magiuswings">GitHub ↗</a></footer>
+<script>
+document.querySelector('#lang').onclick=()=>{const root=document.documentElement;root.lang=root.lang==='en'?'zh':'en'};
+const frames=document.querySelectorAll('[data-frame]');
+for(const button of frames) button.onclick=()=>{
+ const url='images/'+button.dataset.frame+'.png';
+ document.querySelector('#shot').src=url;
+ document.querySelector('#full').href=url;
+ for(const item of frames)item.setAttribute('aria-pressed',String(item===button));
+};
+</script>
+</html>
