@@ -16,12 +16,22 @@ html[lang=en] [lang=zh],html[lang=zh] [lang=en]{display:none}
 .grid{display:grid;grid-template-columns:1fr 1.1fr;gap:5%;align-items:center}
 .bar{height:22px;margin:10px 0 22px;background:var(--line)}.bar b{display:block;height:100%;background:var(--rose)}.bar:last-child b{background:#a49adf}
 footer{font-size:14px} @media(max-width:720px){.grid{display:block}nav button{flex:1 0 45%}section{padding:34px 0}body{font-size:15px}header{font-size:13px}}
+.photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.photos a{color:#ded4dc;text-decoration:none;font-size:15px;cursor:zoom-in}
+.photos img{aspect-ratio:16/10;object-fit:contain;background:#08070a;margin-bottom:7px}
+.photos a:hover,h3{color:var(--rose)}h3{font-size:24px;margin:44px 0 0}
+dialog{width:min(97vw,1660px);max-width:100%;max-height:98dvh;border:1px solid var(--line);background:#100e16;color:white;padding:12px}
+dialog::backdrop{background:#070509ef}dialog img{height:73dvh;object-fit:contain}
+dialog div{display:flex;align-items:center;gap:6px}dialog output{margin-right:auto;font-size:14px}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:720px){.photos{grid-template-columns:1fr}dialog button{padding:6px 10px}dialog img{height:auto;max-height:65dvh}dialog div{margin-top:10px}}
 </style>
 <header><strong>✧　MAGIUSWINGS</strong><button id="lang" type="button"><span lang="en">简体中文</span><span lang="zh">English</span></button></header>
 <main>
 <section style="padding-top:14px">
 <small>RIMWORLD　 /　 MOD PORTFOLIO</small>
 <h1>PuellaMagi</h1>
+<a href="#gallery"><span lang="en">Browse 20 more screenshots ↓</span><span lang="zh">浏览新增的 20 张实机截图 ↓</span></a>
 <p lang="en">When a spell fills the screen, can you still read the battlefield?</p>
 <p lang="zh">当一道魔法铺满屏幕，你还能看清战场吗？</p>
 <figure><a id="full" href="images/impact.png"><img id="shot" alt="Combat VFX · 战场实机" src="images/impact.png" width="1601" height="900" style="height:auto"></a>
@@ -47,9 +57,62 @@ footer{font-size:14px} @media(max-width:720px){.grid{display:block}nav button{fl
 <div><p lang="en">Total effective damage · Devil Homura</p><p lang="zh">恶魔焰 · 总有效伤害</p>
 <span lang="en">Baseline</span><span lang="zh">基线</span>　169.85<div class="bar"><b></b></div>
 <span lang="en">Candidate</span><span lang="zh">候选</span>　62.50<div class="bar"><b style="width:36.8%"></b></div></div></section>
+<section id="gallery"><small>04　 /　 FIELD GALLERY　 ·　 20</small><h2><span lang="en">In-game gallery</span><span lang="zh">实机画廊</span></h2><h3><span lang="en">Domains in conflict</span><span lang="zh">领域对抗</span></h3><p><span lang="en">Follow the seam between the star field and the clock face. In each view, the shape of the border tells you how much ground each side holds.</span><span lang="zh">看星空与钟盘交界的那条线。双方各自占据了多少战场，沿着边界就能读出来。</span></p><div class="photos">
+<a href="images/seam.jpg"><img src="images/seam.jpg" loading="lazy" alt="Madoka and Homura · contested ground / 圆焰对抗 · 交界线"><span lang="en">Madoka and Homura · contested ground</span><span lang="zh">圆焰对抗 · 交界线</span></a>
+<a href="images/stars.jpg"><img src="images/stars.jpg" loading="lazy" alt="Madoka’s domain advances / 圆神领域占优"><span lang="en">Madoka’s domain advances</span><span lang="zh">圆神领域占优</span></a>
+<a href="images/clock.jpg"><img src="images/clock.jpg" loading="lazy" alt="Homura’s clock face takes over / 恶魔焰的钟盘铺开"><span lang="en">Homura’s clock face takes over</span><span lang="zh">恶魔焰的钟盘铺开</span></a>
+<a href="images/touka.png"><img src="images/touka.png" loading="lazy" alt="Touka · a sky full of stars / 灯花 · 群星领域"><span lang="en">Touka · a sky full of stars</span><span lang="zh">灯花 · 群星领域</span></a></div>
+<h3><span lang="en">Kamihama City Hospital</span><span lang="zh">神滨市立医院</span></h3><p><span lang="en">A fountain and pink blossoms mark the entrance, the inner courtyard and the garden. Look for the same motif as the camera moves indoors.</span><span lang="zh">从医院广场到室内庭院，再到空中花园，喷泉和粉色花树把几处看似独立的空间串了起来。</span></p><div class="photos">
+<a href="images/plaza.png"><img src="images/plaza.png" loading="lazy" alt="Hospital plaza / 医院广场"><span lang="en">Hospital plaza</span><span lang="zh">医院广场</span></a>
+<a href="images/floor.png"><img src="images/floor.png" loading="lazy" alt="The floor around the courtyard / 围绕中庭的楼层"><span lang="en">The floor around the courtyard</span><span lang="zh">围绕中庭的楼层</span></a>
+<a href="images/court.png"><img src="images/court.png" loading="lazy" alt="Courtyard fountain / 中庭喷泉"><span lang="en">Courtyard fountain</span><span lang="zh">中庭喷泉</span></a>
+<a href="images/ward.png"><img src="images/ward.png" loading="lazy" alt="Sunlight in the ward / 病房里的日光"><span lang="en">Sunlight in the ward</span><span lang="zh">病房里的日光</span></a>
+<a href="images/bridge.png"><img src="images/bridge.png" loading="lazy" alt="Glass skybridge / 玻璃连廊"><span lang="en">Glass skybridge</span><span lang="zh">玻璃连廊</span></a>
+<a href="images/garden.png"><img src="images/garden.png" loading="lazy" alt="Garden above the city / 空中花园"><span lang="en">Garden above the city</span><span lang="zh">空中花园</span></a></div>
+<h3><span lang="en">Reading an attack</span><span lang="zh">战场上的攻击轨迹</span></h3><p><span lang="en">A line, a fan and a circle give the player different clues about where an attack will land.</span><span lang="zh">直线、扇面和圆环分别把注意力引向不同位置。留意每种攻击的方向和落点。</span></p><div class="photos">
+<a href="images/yachiyo.jpg"><img src="images/yachiyo.jpg" loading="lazy" alt="Yachiyo · a fan of blue light / 八千代 · 蓝光扇面"><span lang="en">Yachiyo · a fan of blue light</span><span lang="zh">八千代 · 蓝光扇面</span></a>
+<a href="images/volley.png"><img src="images/volley.png" loading="lazy" alt="Familiar volley / 使魔齐射"><span lang="en">Familiar volley</span><span lang="zh">使魔齐射</span></a>
+<a href="images/path.png"><img src="images/path.png" loading="lazy" alt="Tart · the path of light / 塔鲁特 · 光路"><span lang="en">Tart · the path of light</span><span lang="zh">塔鲁特 · 光路</span></a>
+<a href="images/burst.png"><img src="images/burst.png" loading="lazy" alt="Tart · the line ignites / 塔鲁特 · 光痕爆裂"><span lang="en">Tart · the line ignites</span><span lang="zh">塔鲁特 · 光痕爆裂</span></a></div>
+<h3><span lang="en">Trials and research</span><span lang="zh">试炼与研究</span></h3><p><span lang="en">Three encounters open with different invitations. The research view shows a separate set of choices about what to build next.</span><span lang="zh">三张试炼界面各有自己的视觉主题。回到研究页，玩家还要决定接下来走哪条科技路线。</span></p><div class="photos">
+<a href="images/law.png"><img src="images/law.png" loading="lazy" alt="Law of Cycles · solo / 圆环之理 · 独行"><span lang="en">Law of Cycles · solo</span><span lang="zh">圆环之理 · 独行</span></a>
+<a href="images/trio.png"><img src="images/trio.png" loading="lazy" alt="Three projections / 三人投影"><span lang="en">Three projections</span><span lang="zh">三人投影</span></a>
+<a href="images/night.png"><img src="images/night.png" loading="lazy" alt="Walpurgisnacht / 魔女之夜"><span lang="en">Walpurgisnacht</span><span lang="zh">魔女之夜</span></a>
+<a href="images/research.png"><img src="images/research.png" loading="lazy" alt="Starsea research tree / 星海科技树"><span lang="en">Starsea research tree</span><span lang="zh">星海科技树</span></a></div>
+<h3><span lang="en">Inside the Mirrors</span><span lang="zh">镜层战斗</span></h3><p><span lang="en">The boss bar changes as the mirror breaks. Three timed warnings appear on the map in the final phase.</span><span lang="zh">镜面破碎后，顶部的首领状态随之变化。进入终局，战场上出现三段倒计时。</span></p><div class="photos">
+<a href="images/mirror.jpg"><img src="images/mirror.jpg" loading="lazy" alt="Winchester · Black Mirror / 镜层 · 黑镜展开"><span lang="en">Winchester · Black Mirror</span><span lang="zh">镜层 · 黑镜展开</span></a>
+<a href="images/collapse.jpg"><img src="images/collapse.jpg" loading="lazy" alt="Shattered world · three beats / 破碎世界 · 三段预警"><span lang="en">Shattered world · three beats</span><span lang="zh">破碎世界 · 三段预警</span></a></div>
+</section>
 </main>
 <footer><span lang="en">Unofficial fan project · In-game captures only</span><span lang="zh">非官方同人项目 · 仅展示游戏实机截图</span><a href="https://github.com/Magiuswings">GitHub ↗</a></footer>
+<dialog aria-labelledby="caption">
+<a id="original" target="_blank" rel="noopener"><img id="enlarge" alt=""></a>
+<div><output id="caption" aria-live="polite"></output>
+<button id="prev" aria-label="Previous / 上一张">←</button>
+<button id="next" aria-label="Next / 下一张">→</button>
+<button id="close" aria-label="Close / 关闭">×</button></div>
+</dialog>
 <script>
+const photos=[...document.querySelectorAll('.photos a')], modal=document.querySelector('dialog');
+let current=0;
+function display(i){
+ current=(i+photos.length)%photos.length;
+ const card=photos[current], picture=document.querySelector('#enlarge');
+ picture.src=document.querySelector('#original').href=card.href;
+ picture.alt=card.querySelector('img').alt;
+ document.querySelector('#caption').textContent=(current+1)+' / '+photos.length+'　'+card.querySelector('[lang="'+document.documentElement.lang+'"]').textContent;
+}
+photos.forEach((card,i)=>card.onclick=e=>{
+ if(e.ctrlKey||e.metaKey||e.shiftKey)return;
+ e.preventDefault();display(i);modal.showModal();
+});
+document.querySelector('#prev').onclick=()=>display(current-1);
+document.querySelector('#next').onclick=()=>display(current+1);
+document.querySelector('#close').onclick=()=>modal.close();
+modal.onkeydown=e=>{
+ if(e.key==='ArrowLeft')display(current-1);
+ if(e.key==='ArrowRight')display(current+1);
+};
 document.querySelector('#lang').onclick=()=>{const root=document.documentElement;root.lang=root.lang==='en'?'zh':'en'};
 const frames=document.querySelectorAll('[data-frame]');
 for(const button of frames) button.onclick=()=>{
